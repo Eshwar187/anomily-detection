@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Cybersecurity Theme - Light Mode */
+    --background: 210 20% 98%;
+    --foreground: 220 13% 13%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 13% 13%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 13% 13%;
+
+    --primary: 217 91% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 214 32% 91%;
+    --secondary-foreground: 220 13% 13%;
+
+    --muted: 214 32% 95%;
+    --muted-foreground: 220 9% 46%;
+
+    --accent: 210 40% 94%;
+    --accent-foreground: 220 13% 13%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 43 96% 56%;
+    --warning-foreground: 220 13% 13%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 217 91% 45%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 220 13% 18%;
+    --sidebar-foreground: 220 9% 89%;
+    --sidebar-primary: 217 91% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 13% 25%;
+    --sidebar-accent-foreground: 220 9% 89%;
+    --sidebar-border: 220 13% 25%;
+    --sidebar-ring: 217 91% 45%;
+
+    /* Custom cybersecurity colors */
+    --cyber-blue: 217 91% 45%;
+    --cyber-red: 0 84% 60%;
+    --cyber-green: 142 76% 36%;
+    --cyber-purple: 271 81% 56%;
+    --cyber-dark: 220 13% 18%;
+    --cyber-gray: 220 9% 46%;
+  }
+
+  .dark {
+    /* Cybersecurity Theme - Dark Mode */
+    --background: 220 13% 9%;
+    --foreground: 220 9% 89%;
+
+    --card: 220 13% 13%;
+    --card-foreground: 220 9% 89%;
+
+    --popover: 220 13% 13%;
+    --popover-foreground: 220 9% 89%;
+
+    --primary: 217 91% 55%;
+    --primary-foreground: 220 13% 9%;
+
+    --secondary: 220 13% 18%;
+    --secondary-foreground: 220 9% 89%;
+
+    --muted: 220 13% 18%;
+    --muted-foreground: 220 9% 56%;
+
+    --accent: 220 13% 18%;
+    --accent-foreground: 220 9% 89%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 76% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 43 96% 56%;
+    --warning-foreground: 220 13% 9%;
+
+    --border: 220 13% 18%;
+    --input: 220 13% 18%;
+    --ring: 217 91% 55%;
+
+    --sidebar-background: 220 13% 12%;
+    --sidebar-foreground: 220 9% 89%;
+    --sidebar-primary: 217 91% 55%;
+    --sidebar-primary-foreground: 220 13% 9%;
+    --sidebar-accent: 220 13% 18%;
+    --sidebar-accent-foreground: 220 9% 89%;
+    --sidebar-border: 220 13% 18%;
+    --sidebar-ring: 217 91% 55%;
+
+    /* Custom cybersecurity colors */
+    --cyber-blue: 217 91% 55%;
+    --cyber-red: 0 84% 60%;
+    --cyber-green: 142 76% 45%;
+    --cyber-purple: 271 81% 66%;
+    --cyber-dark: 220 13% 12%;
+    --cyber-gray: 220 9% 56%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
