@@ -1,5 +1,11 @@
 """
-Network traffic generator utility.
+Network traffic gene        # Attack traffic parameters
+        self.attack_params = {
+            "pkt_count": (20000, 100000),  # Very high packet count (obvious DDoS)
+            "avg_pkt_size": (20, 60),  # Very small packets
+            "entropy": (0.01, 0.2),  # Very low entropy (highly repetitive)
+            "tcp_flags": [41, 43, 45]  # Unusual flag combinations
+        }tility.
 """
 import random
 import numpy as np
